@@ -8,7 +8,7 @@
 <p align="center">
   Engineer who loves building distributed systems and infrastructure that scales. <br><br>
   Currently pursuing my <b>Master's in Computer Science</b> at UC Irvine. <br>
-  Previously @ <b>ServiceNow</b> — Kafka infrastructure, data replication, and Sr. Data platform and distributed systems engineering.
+  Previously @ <b>ServiceNow</b> - Kafka infrastructure, data replication, and Sr. Data platform and distributed systems engineering.
 </p>
 
 ---
