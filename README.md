@@ -1,5 +1,5 @@
 <h1 align="center">Hi There, I'm Nova 👋</h1>
-<h4 align="center">My official name is Kurian Thomas Pulimoottil, but most people call me Kurian or Thomas.</h4>
+<h4 align="center">My official name is Kurian Thomas Pulimoottil, people call me Kurian or Thomas.</h4>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Master+of+Computer+Science+%40+UCI;Senior+Data+Platform+Engineer;Building+scalable+infrastructure" alt="Typing SVG" />
