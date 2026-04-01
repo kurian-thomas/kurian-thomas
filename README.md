@@ -34,5 +34,4 @@ Observability →  Grafana · Splunk · Prometheus
  
 ---
  
-📫 **thomaspk@uci.edu** · [LinkedIn](https://linkedin.com/in/kurian-thomas)
-📫 **kurian.thomas.pulimoottil@gmail.com** 
+📫 **thomaspk@uci.edu** · [LinkedIn](https://www.linkedin.com/in/kurian-thomas-pulimoottil/)
